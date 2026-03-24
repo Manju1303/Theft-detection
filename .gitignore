@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+venv/
+.env
+.venv
+env/
+venv.bak/
+ENV/
+
+# Distribution / packages
+dist/
+build/
+*.egg-info/
+
+# Logs and databases
+logs/
+*.log
+*.db
+!logs/alert_images/.gitkeep
+
+# Models and Weights
+models/*.pt
+models/*.pth
+*.pt
+*.pth
+yolo11x.pt
+yolov8s.pt
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Weird expansion artifact found in list_dir
+"{core,models,alerts,dashboard,utils,config,data,logs,scripts}"/
